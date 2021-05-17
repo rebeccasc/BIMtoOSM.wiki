@@ -6,17 +6,17 @@ To transfrom IFC to OSM data we'll need to filter a lot of information by reduci
 
 ### Geometry infromation
 
-Area
+Area - [`indoor=area`](https://wiki.openstreetmap.org/wiki/Tag:indoor%3Darea)
 * `IfcSlab`/ `IfcSlabStandardCase`/ `IfcSlabElementedCase`
 * `IfcColumn`
 
-Wall
+Wall - [`indoor=wall`](https://wiki.openstreetmap.org/wiki/Tag:indoor%3Dwall)
 * `IfcWall`/ `IfcWallStandardCase`/ `IfcWallElementedCase`
 
-Door
+Door - [`door=yes`](https://wiki.openstreetmap.org/wiki/Key:door)
 * `IfcDoor`/ `IfcDoorStandardCase`
 
-Stair
+Stair - [`highway=steps`](https://wiki.openstreetmap.org/wiki/Tag:highway%3Dsteps)
  * `IfcStair`
 
 ### Material information
