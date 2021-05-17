@@ -1,5 +1,8 @@
 Want to know more about how to use the parser?
 
+## Supported IFC Schema
+The parser currently supports the **IFC4** and **IFC2x3 TC1** schema
+
 ## API
 
 ```kotlin
@@ -44,3 +47,4 @@ val parser = BIMtoOSMParser(config)
 // Parse BIM file
 OSMDataSet osmData = parser.parse("path\\to\\file.ifc")
 ```
+
