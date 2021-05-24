@@ -1,4 +1,4 @@
-Here you can find information about the development.
+All the information about development.
 
 ## IFC to OSM translation
 
