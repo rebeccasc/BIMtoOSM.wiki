@@ -25,7 +25,7 @@ _Not supported right now - follows_
 
 ### More information
 
-A more detailed translation schema can be found at [OSM wiki - Building Information Modeling](https://wiki.openstreetmap.org/wiki/Building_Information_Modeling). For translation the OSM [Simple Indoor Tagging (SIT)](https://wiki.openstreetmap.org/wiki/Simple_Indoor_Tagging) schema was used.
+A more detailed translation schema can be found at [OSM wiki - Building Information Modeling](https://wiki.openstreetmap.org/wiki/Building_Information_Modeling). For translation the OSM [Simple Indoor Tagging (SIT)](https://wiki.openstreetmap.org/wiki/Simple_Indoor_Tagging) schema is used.
 
 ## Workflow - parsing data
 
@@ -36,7 +36,7 @@ A more detailed translation schema can be found at [OSM wiki - Building Informat
 The following steps are performed during the transformation:
 
 ### Pre-processing
-1. **Optimize IFC file**: Block comments will be removed from `.ifc` file. This step is optional and can be set by configuration
+1. **Optimize IFC file**: Block comments and blank lines will be removed from `.ifc` file. This step is optional and can be set by configuration
 
 ### Loading
 2. **Extract IFC environment variables**: Environment variables like length, area, volume or angle units and level tags will be extracted
@@ -44,12 +44,12 @@ The following steps are performed during the transformation:
 3. **Filter and pack data**: Filter the IFC data following the translation schema as described above (use basic IFC entities only)
 
 ### Parsing
-4. **Transform to BIM objects**: Transform serialized entities to internal BIM objects with resolved geometry information. For this step the configuration can be set to two different **solution engines**: `BODY` or `BOUNDING_BOX`. The `BODY` engine will resolve entity geometry more detailed. The `BOUNDING_BOX` engine resolves a less detailed geometry representation. The `BOUNDING_BOX` solution is default option and will be used if no other is available
+4. **Transform to BIM objects**: Transform deserialized entities to internal BIM objects with resolved geometry information. For this step the configuration can be set to two different **solution engines**: `BODY` or `BOUNDING_BOX`. The `BODY` engine will resolve entity geometry more detailed. The `BOUNDING_BOX` engine resolves a less detailed geometry representation. The `BOUNDING_BOX` solution is default option and will be used if no other is available
 5. **Transform to WCS**: Transform coordinates of geometry information to World Coordinate System if possible
 6. **Transform BIM to OSM objects**: Transform internal BIM objects into OSM objects
 
 ### Post-processing
-7. **Optimize OSM data**: Optimize the data size. Merge close nodes or overlapping areas. This step is optional and can be set by configuration
+7. **Optimize OSM data**: Optimize the data complexity. Merge close nodes or overlapping areas. This step is optional and can be set by configuration
 
 
 
