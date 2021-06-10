@@ -4,7 +4,7 @@ All the information about development.
 
 To transfrom IFC to OSM data we'll need to filter a lot of information by reducing object dimensions from 3D to 2D. The following basic IFC entities will be translated:
 
-### Geometry infromation
+### Geometry information
 
 Area - [`indoor=area`](https://wiki.openstreetmap.org/wiki/Tag:indoor%3Darea)
 * `IfcSlab`/ `IfcSlabStandardCase`/ `IfcSlabElementedCase`
